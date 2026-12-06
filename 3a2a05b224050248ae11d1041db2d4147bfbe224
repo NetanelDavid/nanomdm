@@ -1,0 +1,28 @@
+service/certauth/certauth.go
+  12e3ab834ef0633d 33-34,39
+
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "base_commit_sha": "eb3e6e2fd3064ce055818933137b653ab6fae379",
+  "prompts": {
+    "12e3ab834ef0633d": {
+      "tool": "unknown",
+      "id": "c90beede-b3d8-45f6-ac12-6bb0af70798a",
+      "model": "unknown",
+      "author": {
+        "human": "Netanel David <76560153+NetanelDavid@users.noreply.github.com>"
+      },
+      "total_additions": 3,
+      "total_deletions": 1,
+      "sparkey": {
+        "attribution_precision": "commit"
+      }
+    }
+  },
+  "sparkey": {
+    "client_version": ""
+  }
+}
+Sparkey-Session-Id: c90beede-b3d8-45f6-ac12-6bb0af70798a
+Sparkey-Contributor-Uuid: 34ccee0f-9c8a-4b64-b8e9-0649043ce6de
